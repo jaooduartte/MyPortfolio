@@ -1,112 +1,60 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifólio</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de João Paulo Duarte, desenvolvedor full stack em Joinville. Conheça projetos de desenvolvimento web, APIs e aplicativos.">
+  <title>João Paulo Duarte | Desenvolvedor Full Stack</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>João <span>Duarte</span></h1>
-        <nav>
-            <ul class="navegacao-primaria">
-                <li><a href="#home">Inicio</a></li>
-                <li><a href="#about">Sobre mim</a></li>
-                <li><a href="#resume">Trabalhos</a></li>
-                <li><a href="#portifolio">Projetos</a></li>
-                <li><a href="#contact">Contato</a></li>
-            </ul>
-            <i class="fa-solid fa-bars"></i>
-        </nav>
-    </header>
-    <section aria-label="seção curriculo download João" class="section-div">
-        <div>
-            <h1 class="nome">João Paulo Duarte</h1>
-            <h2 class="digitando">Estudante na 2ª fase de Engenharia de Software.</h2>
-            <p class="descricao">Olá, me chamo João Paulo, tenho 27 anos e atualmente estou cursando Engenharia de Software na Universidade Católica de Santa Catarina. Estou na 2ª fase do curso, onde tenho conhecimentos básicos de programação.</p>
-            <a href="#">Download CV</a>
-        </div>
-        <img src="img/Fundo de IMG_0353 Removido.png" alt="João">
+  <header class="topo">
+    <a class="marca" href="#home">João <span>Duarte</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#about">Sobre</a>
+      <a href="#resume">Experiência</a>
+      <a href="#portifolio">Projetos</a>
+      <a href="#contact">Contato</a>
+    </nav>
+  </header>
+  <main id="home">
+    <section class="hero" aria-labelledby="titulo">
+      <div>
+        <p class="eyebrow">Joinville · Santa Catarina</p>
+        <h1 id="titulo">João Paulo Duarte</h1>
+        <p class="subtitulo">Desenvolvedor Full Stack Júnior</p>
+        <p>Desenvolvo aplicações web, APIs e apps mobile. Concluí o curso de Engenharia de Software na Católica SC em 2026.</p>
+        <div class="links"><a class="destaque" href="#portifolio">Ver projetos</a><a href="https://www.linkedin.com/in/jaooduartte/">LinkedIn</a></div>
+      </div>
+      <img src="img/Fundo%20de%20IMG_0353%20Removido.png" alt="João Paulo Duarte">
     </section>
-    <main>
-        <article aria-label="seção sobre mim" class="sobre">
-            <div class="sobre_titulo">
-                <h1>Sobre mim</h1>
-                <p>Perfil Profissional - Isso é tudo sobre mim</p>
-                <div aria-label="seção apenas de ilustrações de botões">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
-            <img src="img/Fundo de IMG_0353 Removido.png" alt="imagem de uma pessoa ilustrativa">
-            <div class="sobre_conteudo">
-                <div class="sobre_texto">
-                    <h1>Eu sou João</h1>
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Asperiores inventore quam velit illum, soluta molestiae! Quo similique mollitia voluptas accusamus.
-                        <br>
-                        <br>
-                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Asperiores inventore quam velit illum, soluta molestiae! Quo similique mollitia voluptas accusamus.
-                    </p>
-                </div>
-                <div class="sobre_info">
-                    <p><i class="fa-solid fa-calendar-days"></i> 19-06-1996</p>
-                    <p><i class="fa-sharp fa-solid fa-laptop-code"></i> Disponivel para trabalhos</p>
-                    <p><i class="fa-solid fa-location-dot"></i> Joinville-SC-BR</p>
-                    <p><i class="fa-solid fa-phone-volume"></i> (47)99991-9004</p>
-                    <p><i class="fa-solid fa-envelope"></i> jpdx2010@hotmail.com</p>
-                </div>
-            </div>
-        </article>
-    </main>
-    <section class="services">
-        <div class="sobre_titulo">
-            <h1>Sobre mim</h1>
-            <p>Perfil Profissional - Isso é tudo sobre mim</p>
-            <div aria-label="seção apenas de ilustrações de botões">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-        <div class="my_services">
-            <ul aria-label="navegação secundária">
-                <li>
-                    <i class="fa-solid fa-pen-to-square"></i>
-                    <h3>WEB & UX</h3>
-                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequuntur, optio?</p>
-                </li>
-                <li>
-                    <i class="fa-solid fa-globe"></i>
-                    <h3>WEB Developer</h3>
-                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequuntur, optio?</p>
-                </li>
-                <li>
-                    <i class="fa-solid fa-camera"></i>
-                    <h3>Creative Design</h3>
-                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequuntur, optio?</p>
-                </li>
-                <li>
-                    <i class="fa-solid fa-layer-group"></i>
-                    <h3>WEB & UX</h3>
-                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequuntur, optio?</p>
-                </li>
-                <li>
-                    <i class="fa-solid fa-medal"></i>
-                    <h3>WEB & UX</h3>
-                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequuntur, optio?</p>
-                </li>
-                <li>
-                    <i class="fa-solid fa-palette"></i>
-                    <h3>WEB & UX</h3>
-                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequuntur, optio?</p>
-                </li>
-            </ul>
-        </div>
+    <section id="about">
+      <h2>Sobre mim</h2>
+      <p>Minha experiência combina desenvolvimento full stack e suporte a sistemas. Gosto de começar pelo problema de quem usa o produto, investigar o que está acontecendo e validar a correção antes de entregar.</p>
+      <p class="stack">TypeScript · JavaScript · Angular · React · Node.js · NestJS · PHP/Laravel · SQL · React Native/Expo</p>
     </section>
-
-    <script src="script.js"></script>
+    <section id="resume">
+      <h2>Experiência</h2>
+      <div class="grade">
+        <article><p class="eyebrow">Out 2025 – Jul 2026</p><h3>Eloverde · Desenvolvedor Full Stack Júnior</h3><p>Manutenção de sistemas em produção com Angular e PHP/Laravel, correção de bugs, evolução de funcionalidades e investigação de dados com SQL.</p></article>
+        <article><p class="eyebrow">Nov 2023 – Out 2025</p><h3>Eloverde · Suporte</h3><p>Atendimento aos usuários e investigação de problemas no sistema.</p></article>
+        <article><h3>JD Labs · Fundador</h3><p>Desenvolvimento web independente.</p><a href="https://jdlabs.com.br/">Conhecer a JD Labs</a></article>
+      </div>
+    </section>
+    <section id="portifolio">
+      <h2>Projetos</h2>
+      <div class="grade">
+        <article><h3>ATLA</h3><p>Plataforma para organizações, com gestão de eventos, check-in e loja. No backend, trabalho com TypeScript, NestJS e migrações SQL.</p><a href="https://useatla.com.br/">Conhecer o ATLA</a></article>
+        <article><h3>Tá no Preço</h3><p>Aplicativo de comparação de preços com React Native e Expo, integrado a uma API e acompanhado por testes e análise de logs.</p><a href="https://tanopreco.app/">Conhecer o Tá no Preço</a></article>
+        <article><h3>LAJE</h3><p>Projeto acadêmico de gestão de liga universitária com React e uma API em Node.js e TypeScript. Corrigi um conflito de ordenação dentro de uma transação e incluí teste de regressão.</p><div class="links"><a href="https://laje-tcc.vercel.app/calendario-da-liga">Ver calendário</a><a href="https://github.com/jaooduartte/laje-api/pull/70">Ver correção no código</a></div></article>
+        <article><h3>RodApp</h3><p>Aplicação web com Next.js, Supabase, Mapbox e Stripe.</p><a href="https://rodapp.vercel.app/">Abrir RodApp</a></article>
+        <article><h3>SmartParking</h3><p>Protótipo de estacionamento com ESP32 e C++ que lê um sensor ultrassônico e envia os dados via HTTP.</p><a href="https://github.com/jaooduartte/smartparking-firmware">Ver firmware no GitHub</a></article>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <h2>Contato</h2>
+    <div class="links"><a href="https://www.linkedin.com/in/jaooduartte/">LinkedIn</a><a href="https://github.com/jaooduartte">GitHub</a></div>
+  </footer>
 </body>
 </html>
